@@ -1,0 +1,5 @@
+{
+  "name": "FX Optimize AI",
+  "description": "AI-driven FX execution optimization prototype for payment operations, featuring market condition prediction and cost-efficient execution window identification.",
+  "requestFramePermissions": []
+}
